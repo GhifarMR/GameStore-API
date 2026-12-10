@@ -26,3 +26,4 @@
 /Users/macbookair/Documents/test/juliocasal/GameStore.Api/obj/Debug/net10.0/GameStore.Api.pdb
 /Users/macbookair/Documents/test/juliocasal/GameStore.Api/obj/Debug/net10.0/GameStore.Api.genruntimeconfig.cache
 /Users/macbookair/Documents/test/juliocasal/GameStore.Api/obj/Debug/net10.0/ref/GameStore.Api.dll
+/Users/macbookair/Documents/test/juliocasal/GameStore.Api/obj/Debug/net10.0/GameStore.Api.sourcelink.json
